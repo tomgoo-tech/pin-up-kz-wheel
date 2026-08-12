@@ -1,0 +1,26 @@
+{
+  "hosting": {
+    "site": "pin-up-kz-wheel",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "README.md",
+      "start.command",
+      "start.bat",
+      "manifest.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "headers": [
+      {
+        "source": "/assets/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    ]
+  }
+}

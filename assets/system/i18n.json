@@ -1,0 +1,17 @@
+{
+  "en": {
+    "spin_button": "Spin",
+    "wheel_plus_spins": "Spins",
+    "wheel_retry": "Again",
+    "wheel_empty": "Empty",
+    "main_title": "Spin and win!",
+    "attempts_label": "Your attempts:",
+    "popup_title": "Congratulations!",
+    "popup_win_prefix": "Your win:",
+    "popup_retry_button": "Again",
+    "popup_claim_button": "Claim bonus",
+    "popup_world_cup_bonus": "WORLD CUP 2026 SPECIAL BONUS",
+    "popup_page_bonus_label": "Welcome Bonus",
+    "popup_page_cta_button": "Get Bonus"
+  }
+}
